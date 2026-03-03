@@ -47615,8 +47615,8 @@ s=this.b
 return s*(B.h.hW(a-1,this.a)+1)-(s-this.d)}}
 A.a_K.prototype={}
 A.a_L.prototype={
-AK(a){var s=Math.max(0,a.w-120)/11,r=s/0.65
-return new A.a_O(11,r+12,s+12,r,s,A.q0(a.x))}}
+AK(a){var s=Math.max(0,a.w-36)/4,r=s/0.65
+return new A.a_O(4,r+12,s+12,r,s,A.q0(a.x))}}
 A.oz.prototype={
 k(a){return"crossAxisOffset="+A.n(this.w)+"; "+this.Pe(0)}}
 A.DN.prototype={
